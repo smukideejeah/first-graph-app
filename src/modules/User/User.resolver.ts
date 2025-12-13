@@ -1,5 +1,4 @@
 import ApolloServerConfig from "../../shared/interfaces/ApolloServerConfig.interface.js";
-import UserRepository from "./User.repository.js";
 import { GraphQLError, GraphQLResolveInfo } from "graphql";
 
 export default {
